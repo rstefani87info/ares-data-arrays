@@ -1,0 +1,19 @@
+{
+  "name": "@ares/data-arrays",
+  "version": "1.0.0",
+  "description": "Array utilities",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "array"
+  ],
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}
