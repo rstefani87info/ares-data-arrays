@@ -99,6 +99,7 @@ export function convertArrayToObject(this_array, keys, additionalCallback = () =
  */
 
 export function isIterable(data) {
+  // eslint-disable-next-line eqeqeq
   return data != null && typeof data[Symbol.iterator] === "function";
 }
 
